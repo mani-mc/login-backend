@@ -17,8 +17,8 @@ app.use(
 app.use(express.json());
 
 const users = [
-  { id: 1, email: "demo@example.com", password: "password123" },
-  { id: 2, email: "user@example.com", password: "securepass456" },
+  { id: 1, email: "mani@gmail.com", password: "mani18" },
+  { id: 2, email: "user@gmail.com", password: "mani18" },
 ];
 
 app.post("/api/login", (req, res) => {
